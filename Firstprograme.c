@@ -1,5 +1,7 @@
 #include <stdio.h>
 int main() {
-	printf("hellow anna");
+	printf("hellow \n");
+	printf("hellow anna \n");
 	return 0;
+
 }
